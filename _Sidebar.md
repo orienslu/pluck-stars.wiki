@@ -28,4 +28,4 @@
 
 - [Vampire Survivors Wiki](https://vampire-survivors.fandom.com/)
 - [ヴァンパイア サバイバーズ攻略](https://gamerch.com/vampiresurvivors/)
-- [王者荣耀](https://pvp.qq.com/)
+- [王者荣耀游戏介绍](https://pvp.qq.com/web201605/introduce.shtml)
