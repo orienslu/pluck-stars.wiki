@@ -53,6 +53,10 @@
 
 ## 游戏程序
 
+### 新手教程
+- [Ruby's Adventure：2D 初学者](https://learn.u3d.cn/tutorial/unity-ruby-adventure?chapterId=63562b27edca72001f21d0af#61f105e5eb46bf001f564040)
+- [游戏 UI 新工具：UI Toolkit 教程 — 开始界面](https://learn.u3d.cn/tutorial/ui-toolkit-start-menu?chapterId=63562b29edca72001f21d1dc#62ea6e53c9229700207c6f3d)
+
 
 # 贡献指南
 
