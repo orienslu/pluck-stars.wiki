@@ -14,3 +14,6 @@
 ## 生成地图
 
 ## AI
+
+# 参考文献
+- [教你做游戏：浅谈 Roguelike 游戏中的算法](./https://www.gcores.com/articles/101550)
