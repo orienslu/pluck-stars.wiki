@@ -64,3 +64,4 @@
 - [Vampire Survivors Wiki](https://vampire-survivors.fandom.com/)
 - [ヴァンパイア サバイバーズ攻略](https://gamerch.com/vampiresurvivors/)
 - [王者荣耀游戏介绍](https://pvp.qq.com/web201605/introduce.shtml)
+- [教你做游戏：浅谈 Roguelike 游戏中的算法](./https://www.gcores.com/articles/101550)
