@@ -1,3 +1,3 @@
-### "Build games that stand the test of time."
+### “构建持久不衰的游戏。”
 
-Community content is available under [CC-BY-SA](https://www.fandom.com/licensing) unless otherwise noted.
+参考[贡献指南](./贡献指南)，加入我们一起创造世界。
