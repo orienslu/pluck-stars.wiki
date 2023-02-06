@@ -61,6 +61,8 @@
 - [如何通过 15 个步骤编写 Roguelike](http://www.roguebasin.com/index.php/How_to_Write_a_Roguelike_in_15_Steps)
 
 # 贡献指南
+- [如何贡献](./如何贡献)
+- [分成机制](./分成机制)
 
 # 参考文献
 
